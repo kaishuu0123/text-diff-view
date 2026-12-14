@@ -248,13 +248,13 @@ importers:
         version: 2.6.4
       '@electron-toolkit/tsconfig':
         specifier: ^2.0.0
-        version: 2.0.0(@types/node@24.19.4)
+        version: 2.0.0(@types/node@24.19.5)
       '@tailwindcss/vite':
         specifier: ^4.3.5
-        version: 4.3.5(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0))
+        version: 4.3.5(vite@8.4.0(@types/node@24.19.5)(jiti@2.7.0))
       '@types/node':
         specifier: ^24.19.4
-        version: 24.19.4
+        version: 24.19.5
       '@types/react':
         specifier: ^19.3.3
         version: 19.3.3
@@ -263,7 +263,7 @@ importers:
         version: 19.3.0(@types/react@19.3.3)
       '@vitejs/plugin-react':
         specifier: ^6.3.0
-        version: 6.3.0(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0))
+        version: 6.3.0(vite@8.4.0(@types/node@24.19.5)(jiti@2.7.0))
       cross-env:
         specifier: ^10.1.0
         version: 10.1.0
@@ -275,7 +275,7 @@ importers:
         version: 26.18.0(electron-builder-squirrel-windows@26.18.0)(supports-color@7.2.0)
       electron-vite:
         specifier: ^6.0.0
-        version: 6.0.0(supports-color@7.2.0)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0))
+        version: 6.0.0(supports-color@7.2.0)(vite@8.4.0(@types/node@24.19.5)(jiti@2.7.0))
       postcss:
         specifier: ^8.5.33
         version: 8.5.33
@@ -293,7 +293,7 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^8.4.0
-        version: 8.4.0(@types/node@24.19.4)(jiti@2.7.0)
+        version: 8.4.0(@types/node@24.19.5)(jiti@2.7.0)
 
 packages:
 
@@ -1616,11 +1616,8 @@ packages:
   '@types/ms@0.7.34':
     resolution: {integrity: sha512-nG96G3Wp6acyAgJqGasjODb+acrI7KltPiRxzHPXnP3NgI28bpQDRv53olbqGXbfcgF5aiiHmO3xpwEpS5Ld9g==}
 
-  '@types/node@24.19.2':
-    resolution: {integrity: sha512-93d49wCWJkCyN87MxLpNN6KXPCwFw7bVUg79mGUV1OS40JGWwVCr8n61DXCSqz7CV6/VfPkb7xec7uP2M+QHWQ==}
-
-  '@types/node@24.19.4':
-    resolution: {integrity: sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==}
+  '@types/node@24.19.5':
+    resolution: {integrity: sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==}
 
   '@types/react-dom@19.3.0':
     resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
@@ -3319,9 +3316,9 @@ snapshots:
     dependencies:
       electron: 45.5.0(supports-color@7.2.0)
 
-  '@electron-toolkit/tsconfig@2.0.0(@types/node@24.19.4)':
+  '@electron-toolkit/tsconfig@2.0.0(@types/node@24.19.5)':
     dependencies:
-      '@types/node': 24.19.4
+      '@types/node': 24.19.5
 
   '@electron-toolkit/utils@4.0.0(electron@45.5.0(supports-color@7.2.0))':
     dependencies:
@@ -4459,12 +4456,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.0(@types/node@24.19.5)(jiti@2.7.0))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.0(@types/node@24.19.4)(jiti@2.7.0)
+      vite: 8.4.0(@types/node@24.19.5)(jiti@2.7.0)
 
   '@tybys/wasm-util@0.10.5':
     dependencies:
@@ -4475,7 +4472,7 @@ snapshots:
     dependencies:
       '@types/http-cache-semantics': 4.0.4
       '@types/keyv': 3.1.4
-      '@types/node': 24.19.2
+      '@types/node': 24.19.5
       '@types/responselike': 1.0.3
 
   '@types/debug@4.1.12':
@@ -4484,21 +4481,17 @@ snapshots:
 
   '@types/fs-extra@9.0.13':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 24.19.5
 
   '@types/http-cache-semantics@4.0.4': {}
 
   '@types/keyv@3.1.4':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 24.19.5
 
   '@types/ms@0.7.34': {}
 
-  '@types/node@24.19.2':
-    dependencies:
-      undici-types: 7.24.6
-
-  '@types/node@24.19.4':
+  '@types/node@24.19.5':
     dependencies:
       undici-types: 7.24.6
 
@@ -4512,7 +4505,7 @@ snapshots:
 
   '@types/responselike@1.0.3':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 24.19.5
 
   '@types/trusted-types@2.0.7':
     optional: true
@@ -4577,10 +4570,10 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitejs/plugin-react@6.3.0(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0))':
+  '@vitejs/plugin-react@6.3.0(vite@8.4.0(@types/node@24.19.5)(jiti@2.7.0))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.4.0(@types/node@24.19.4)(jiti@2.7.0)
+      vite: 8.4.0(@types/node@24.19.5)(jiti@2.7.0)
 
   '@vscode/codicons@0.0.36': {}
 
@@ -5001,7 +4994,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  electron-vite@6.0.0(supports-color@7.2.0)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0)):
+  electron-vite@6.0.0(supports-color@7.2.0)(vite@8.4.0(@types/node@24.19.5)(jiti@2.7.0)):
     dependencies:
       '@babel/core': 7.29.13(supports-color@7.2.0)
       '@babel/plugin-transform-arrow-functions': 7.29.7(@babel/core@7.29.13(supports-color@7.2.0))
@@ -5009,7 +5002,7 @@ snapshots:
       magic-string: 1.4.5
       picocolors: 1.1.1
       rolldown: 1.2.19
-      vite: 8.4.0(@types/node@24.19.4)(jiti@2.7.0)
+      vite: 8.4.0(@types/node@24.19.5)(jiti@2.7.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -5029,7 +5022,7 @@ snapshots:
     dependencies:
       '@electron-internal/extract-zip': 1.0.10
       '@electron/get': 5.1.0(supports-color@7.2.0)
-      '@types/node': 24.19.4
+      '@types/node': 24.19.5
     transitivePeerDependencies:
       - supports-color
 
@@ -5986,7 +5979,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0):
+  vite@8.4.0(@types/node@24.19.5)(jiti@2.7.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -5994,7 +5987,7 @@ snapshots:
       rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 24.19.4
+      '@types/node': 24.19.5
       fsevents: 2.3.3
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
